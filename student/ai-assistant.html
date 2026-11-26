@@ -1,0 +1,34 @@
+<!doctype html><html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><title>AI Assistant</title><link rel="stylesheet" href="../css/style.css"></head><body><div class="dashboard-shell"><aside class="dashboard-sidebar"><a class="brand" href="../index.html">Mildness Hub</a><nav class="dashboard-nav"><a href="student-dashboard.html">Dashboard</a><a href="ai-assistant.html" aria-current="page">AI Assistant</a></nav></aside><main class="dashboard-main"><h1>AI Learning Assistant</h1>
+  <section class="section-card"><p>Use the assistant to explain concepts, summarize lessons, practise recall and plan revision. It supports independent learning and does not complete assignments for you.</p>
+    <form id="assistant-form">
+      <div class="form-field"><label for="assistant-mode">Learning support</label><select id="assistant-mode"><option value="explain">Explain a topic simply</option><option value="summarize">Summarize a completed lesson</option><option value="practice">Generate practice questions</option><option value="review">Review a learned topic</option><option value="error">Help understand a coding error</option><option value="debug">Explain debugging steps</option><option value="revision">Recommend revision</option></select></div>
+      <div class="form-field"><label for="assistant-question">What would you like help with?</label><textarea id="assistant-question" rows="5" placeholder="Example: Explain software testing and give me a question to try."></textarea></div>
+      <button class="button" type="submit">Ask Assistant</button>
+    </form>
+  </section>
+  <section class="section-card lesson-section" id="assistant-answer" aria-live="polite"><h2>Learning response</h2><p>Choose a support type and enter a topic. The assistant will guide your understanding rather than provide a submission-ready answer.</p></section>
+  <section class="section-card lesson-section"><h2>Independent learning reminder</h2><p>Try the explanation yourself first, explain the idea in your own words, test it with a small example and ask for feedback when you are stuck.</p></section>
+</main>
+<script>
+document.querySelector('#assistant-form').addEventListener('submit', (event) => {
+  event.preventDefault();
+  const mode = document.querySelector('#assistant-mode').value;
+  const topic = document.querySelector('#assistant-question').value.trim();
+  const response = document.querySelector('#assistant-answer');
+  if (!topic) {
+    response.querySelector('p').textContent = 'Enter a topic or question before requesting learning support.';
+    return;
+  }
+  const prompts = {
+    explain: 'Start by identifying the need, the intended users and the expected result.',
+    summarize: 'Break the lesson into a purpose, main concepts, example, and three key points.',
+    practice: 'Try this question first: explain the topic in your own words, then give one real-world example.',
+    review: 'Review by recalling the definition, stages, example and why the topic matters.',
+    error: 'Read the error message, identify the line and expected versus actual value, then test one small change.',
+    debug: 'Reproduce the issue, inspect the smallest relevant section, use a simple test, change one thing and verify.',
+    revision: 'Revise after weaker areas: review the lesson summary, answer practice questions and return to one practical example.'
+  };
+  response.querySelector('p').textContent = `${prompts[mode]} Topic: ${topic}`;
+});
+</script>
+</div></body></html>

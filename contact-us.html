@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Contact Mildness Awareness Hub by email, Instagram, WhatsApp, or the contact form.">
+    <title>Contact Us | Mildness Awareness Hub</title>
+    <link rel="stylesheet" href="css/style.css">
+    <script src="css/script.js" defer></script>
+</head>
+<body>
+    <header class="site-header">
+        <a class="brand" href="index.html">Mildness Awareness Hub</a>
+        <nav class="navbar" aria-label="Main navigation">
+            <a href="index.html">Home</a>
+            <a href="about.html">About</a>
+            <a href="courses.html">Courses</a>
+            <a href="content.html">Content</a>
+            <a href="contact-us.html" aria-current="page">Contact</a>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero contact-hero" aria-labelledby="page-title">
+            <p class="eyebrow">We are here to help</p>
+            <h1 id="page-title">Contact Us</h1>
+            <p class="organizers">We would love to hear from you. Reach out to us through any of the channels below.</p>
+        </section>
+
+        <section class="contact-grid" aria-label="Contact information">
+            <article class="section-card contact-card">
+                <h2>Email Address</h2>
+                <p><a href="mailto:atmildnessofficial@gmail.com">atmildnessofficial@gmail.com</a></p>
+            </article>            <article class="section-card contact-card">
+                <h2>Phone</h2>
+                <p><a href="tel:+2349019876986">+234 901 987 6986</a></p>
+            </article>
+            <article class="section-card contact-card">
+                <h2>Instagram</h2>
+                <p><a href="https://instagram.com/mildness66">instagram.com/mildness66</a></p>
+            </article>
+            <article class="section-card contact-card">
+                <h2>WhatsApp</h2>
+                <p><a href="https://wa.me/2347075095316">Chat with us directly on WhatsApp</a></p>
+            </article>
+        </section>
+
+        <section class="section-card contact-form-section" aria-labelledby="form-title">
+            <h2 id="form-title">Have a question?</h2>
+            <p>Feel free to contact us. We will be happy to assist you.</p>
+            <p id="form-help" class="form-help">Complete the form to open a message draft in your email app. You will need to review and send it there.</p>
+
+            <form id="contact-form" action="mailto:atmildnessofficial@gmail.com" method="post" enctype="text/plain" aria-describedby="form-help form-status" novalidate>
+                <div class="form-field">
+                    <label for="full-name">Full name</label>
+                    <input id="full-name" name="fullName" type="text" autocomplete="name" required>
+                </div>
+                <div class="form-field">
+                    <label for="email">Email address</label>
+                    <input id="email" name="email" type="email" autocomplete="email" required>
+                </div>
+                <div class="form-field">
+                    <label for="message">Message</label>
+                    <textarea id="message" name="message" rows="6" required></textarea>
+                </div>
+                <button class="button contact-submit" type="submit">Prepare Email</button>
+                <p id="form-status" class="form-status" role="status" aria-live="polite"></p>
+            </form>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <p>Career Catalyst Technologies through Mildness Awareness Hub</p>
+    </footer>
+</body>
+</html>
