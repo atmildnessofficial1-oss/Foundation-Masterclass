@@ -887,6 +887,15 @@ td {
         grid-template-columns: 1fr;
     }
 
+    .register-heading {
+        margin: -24px -24px 20px;
+        padding: 28px 24px 24px;
+    }
+
+    .pathway-options {
+        grid-template-columns: 1fr;
+    }
+
     .dashboard-shell {
         grid-template-columns: 1fr;
     }
