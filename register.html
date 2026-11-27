@@ -2,13 +2,16 @@
 <head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><title>Student Registration | Mildness Digital Skill Hub</title><link rel="stylesheet" href="css/style.css"><script src="js/auth.js" defer></script></head>
 <body>
 <header class="site-header"><a class="brand" href="index.html">Mildness Digital Skill Hub</a><nav class="navbar"><a href="index.html">Home</a><a href="courses.html">Courses</a><a href="login.html">Login</a></nav></header>
-<main><section class="section-card form-layout"><h1>Create your student account</h1><p>Register for the Foundation Masterclass and choose a learning pathway.</p>
+<main><section class="section-card form-layout register-card"><div class="register-heading"><p class="eyebrow dark-eyebrow">Student registration</p><h1>Create your student account</h1><p>Join the Foundation Masterclass and choose the pathway that matches your experience.</p></div>
 <form id="register-form" novalidate>
   <div class="form-field"><label for="full-name">Full name</label><input id="full-name" name="fullName" autocomplete="name" required></div>
   <div class="form-row"><div class="form-field"><label for="register-email">Email address</label><input id="register-email" name="email" type="email" autocomplete="email" required></div><div class="form-field"><label for="phone">Phone number</label><input id="phone" name="phone" type="tel" autocomplete="tel" required></div></div>
   <div class="form-row"><div class="form-field"><label for="register-password">Password</label><input id="register-password" name="password" type="password" autocomplete="new-password" minlength="8" required></div><div class="form-field"><label for="confirm-password">Confirm password</label><input id="confirm-password" name="confirmPassword" type="password" autocomplete="new-password" required></div></div>
   <div class="form-field"><label for="course">Select course</label><select id="course" name="course" required><option value="">Choose a course</option><option value="foundation-software-development">Foundation Masterclass in Software Development</option></select></div>
-  <fieldset class="form-field"><legend>Select pathway</legend><label><input type="radio" name="pathway" value="beginner" required> Beginner</label><br><label><input type="radio" name="pathway" value="intermediate"> Intermediate</label></fieldset>
+  <fieldset class="form-field pathway-field"><legend>Select pathway</legend><div class="pathway-options">
+    <label class="pathway-option" for="pathway-beginner"><input id="pathway-beginner" type="radio" name="pathway" value="beginner" required><span class="pathway-option-copy"><strong>Beginner</strong><small>Start with core concepts and guided practice</small></span></label>
+    <label class="pathway-option" for="pathway-intermediate"><input id="pathway-intermediate" type="radio" name="pathway" value="intermediate"><span class="pathway-option-copy"><strong>Intermediate</strong><small>Build on existing coding knowledge</small></span></label>
+  </div></fieldset>
   <label class="auth-checkbox" for="terms"><input id="terms" name="terms" type="checkbox" required><span>I accept the terms and conditions.</span></label>
   <p id="register-status" class="form-status" role="status"></p><button class="button contact-submit" type="submit">Create Account</button>
 </form><p class="auth-links"><a href="login.html">Already have an account? Login</a></p></section></main>

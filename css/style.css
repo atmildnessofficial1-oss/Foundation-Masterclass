@@ -628,6 +628,33 @@ h1 {
     margin: 24px auto 0;
 }
 
+.register-card {
+    overflow: hidden;
+}
+
+.register-heading {
+    margin: -38px -38px 22px;
+    padding: 34px 38px 28px;
+    background: linear-gradient(135deg, #432c78, #7652bd);
+    color: #fff;
+}
+
+.register-heading h1 {
+    max-width: none;
+    margin: 0 0 8px;
+    color: #fff;
+    font-size: clamp(1.8rem, 5vw, 2.65rem);
+}
+
+.register-heading p:last-child {
+    margin: 0;
+    color: #eee8ff;
+}
+
+.register-heading .dark-eyebrow {
+    color: #d7c7ff;
+}
+
 .form-layout .form-field {
     margin-top: 16px;
 }
@@ -636,6 +663,97 @@ h1 {
     display: grid;
     grid-template-columns: 1fr 1fr;
     gap: 16px;
+}
+
+.pathway-field {
+    margin: 22px 0 18px;
+    padding: 18px;
+    border: 1px solid #ddd5ef;
+    border-radius: 12px;
+    background: #faf9fe;
+}
+
+.pathway-field legend {
+    padding: 0 8px;
+    color: #38245f;
+    font-weight: 800;
+}
+
+.pathway-options {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 12px;
+}
+
+.pathway-option {
+    display: flex !important;
+    align-items: flex-start;
+    gap: 10px;
+    margin: 0 !important;
+    padding: 16px;
+    border: 1px solid #ded7ed;
+    border-radius: 10px;
+    background: #fff;
+    cursor: pointer;
+    transition: border-color 150ms ease, background 150ms ease, box-shadow 150ms ease;
+}
+
+.pathway-option:hover {
+    border-color: #7652bd;
+    box-shadow: 0 5px 16px rgb(67 44 120 / 8%);
+}
+
+.pathway-option:has(input:checked) {
+    border-color: #7652bd;
+    background: #f1ecff;
+    box-shadow: 0 0 0 2px rgb(118 82 189 / 12%);
+}
+
+.pathway-option input {
+    display: inline-block;
+    flex: 0 0 auto;
+    width: 18px;
+    height: 18px;
+    margin: 3px 0 0;
+    padding: 0;
+    accent-color: #7652bd;
+}
+
+.pathway-option-copy {
+    display: block;
+    min-width: 0;
+    color: #24213a !important;
+    text-align: left !important;
+    font-size: 16px !important;
+}
+
+.pathway-option-copy strong,
+.pathway-option-copy small {
+    display: block;
+}
+
+.pathway-option-copy strong {
+    margin-bottom: 3px;
+    color: #38245f;
+}
+
+.pathway-option-copy small {
+    color: #686178;
+    font-size: 0.82rem;
+    font-weight: 400;
+    line-height: 1.35;
+}
+
+.register-card .contact-submit {
+    width: 100%;
+    min-height: 48px;
+    background: #432c78;
+    color: #fff;
+}
+
+.register-card .contact-submit:hover,
+.register-card .contact-submit:focus-visible {
+    background: #5b3e92;
 }
 
 .auth-links {
